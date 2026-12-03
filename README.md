@@ -4,18 +4,10 @@ I am a product engineer and 2026 Computer Science graduate in Ploiești, Romania
 
 My portfolio is [plainsite.dev](https://plainsite.dev/en/) and my email is serbdari98@gmail.com.
 
-<table width="100%">
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://dayrodistribution.com"><img width="100%" src="assets/dayro-website.webp" alt="Home page of the Dayro Distribution bilingual product catalogue" /></a>
-      <br /><b>Dayro Distribution website</b><br /><sub>Client work, live</sub>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://plainsite.dev/en/projects/field-sales-ordering-app/"><img width="100%" src="assets/ordering-app.webp" alt="Office approval screen of the field sales ordering app shown with demo data" /></a>
-      <br /><b>Ordering app for a field sales team</b><br /><sub>Client work, shown with demo data</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://plainsite.dev/en/projects/field-sales-ordering-app/"><img width="80%" src="assets/ordering-app.webp" alt="Office approval screen of the field sales ordering app shown with demo data" /></a>
+  <br /><b>Ordering app for a field sales team</b><br /><sub>Client work, shown with demo data</sub>
+</p>
 
 ## How I work
 
@@ -27,11 +19,9 @@ I define the problem, design, architecture, and acceptance criteria. AI coding a
 
 Client repositories are private.
 
-- **[Dayro Distribution website](https://dayrodistribution.com).** I built and host this bilingual catalogue of 277 products across 1,680 variants for a Romanian distributor of construction fixings.
-  <br /><sub>Bilingual RO/EN, quote flow to WhatsApp and email, 32 unit tests and Playwright checks</sub>
-- **[Ordering app for a field sales team](https://plainsite.dev/en/projects/field-sales-ordering-app/).** Sales agents place orders on their phones and the office approves them for XML export. The app syncs read-only from the accounting database and blocks all writes to it.
-  <br /><sub>Daily 06:00 read-only sync with SQL write guard, 73 automated tests</sub>
-- **Platform for youth sports clubs.** Two of us build one system for clubs, coaches, and parents across web, Android, and iOS.
+- **Bilingual B2B product catalogue website.** I built and host a Romanian and English product catalogue for a construction-fixings distributor, with a quote flow to WhatsApp and email.
+- **[Ordering app for a field sales team](https://plainsite.dev/en/projects/field-sales-ordering-app/).** Sales agents place orders on their phones and the office approves them for XML export. The app syncs read-only from the accounting database and blocks all writes with an SQL guard.
+- **Platform for youth sports clubs.** I co-build a web, Android, and iOS system for clubs, coaches, and parents.
 
 ### Open source
 
